@@ -1,5 +1,5 @@
 #  About-my-teammates
-## Mentor: Vijay sir
+## Mentor: Prof. Vijay Rayar sir
 |SL.no|Name|Address|Hobbies|Photo|
 |-----|----|-------|-------|-----|
 |1|Akhilesh Gouda|Kle boys hostel|playing outdoor games|<img src="https://user-images.githubusercontent.com/120178275/207313351-fe0c76d7-5455-4b31-9de0-3cf23039014d.jpg?w=2000" height="100" width="100"/>
