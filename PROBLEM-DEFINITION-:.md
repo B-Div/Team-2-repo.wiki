@@ -40,10 +40,10 @@
 |5|Yes the storage is required|
 |6|It should be grey color|
 
-#PROBLEM DEFINITION VERSION 1.1 
+# PROBLEM DEFINITION VERSION 1.1 
 The machine should crush papers into small pieces which runs automatic and is portable and works using both electricity and battery which is grey in color has a storage for crushed papers.
 
-#1.4 IDENTIFYING CLIENTS CONSTRAINTS:
+# 1.4 IDENTIFYING CLIENTS CONSTRAINTS:
 
                                                      Table 4 Constraints of client.
 
