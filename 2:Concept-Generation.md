@@ -22,3 +22,10 @@
 
 # 2.3 Function Clustering
 
+![image](https://user-images.githubusercontent.com/120178275/209426446-ec6adb85-ebbd-4698-afd1-e9b218a34f8d.png)
+
+# 2.4 Sub Systems Identified
+1.Paper Handling Unit.                                                                                                                                                  
+2.Paper Cutting Unit.                                                                                                                                            
+3.Interface Unit.                                                                                                                                                                                                      
+4.Casing.
