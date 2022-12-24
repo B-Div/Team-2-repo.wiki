@@ -18,3 +18,4 @@
 
 
 # 2.2 Function Tree 
+![image](https://user-images.githubusercontent.com/120178275/209426179-bb223ca4-8b53-4ab1-b7a9-9cab40748cc0.png)
