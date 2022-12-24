@@ -4,8 +4,17 @@
 |Team 02|Functions from user Perspective| Functions from Designer Perspective|
 |-------|-------------------------------|-------------------------------------|
 |1|Paper Cutting Machine| Sense the paper|
-|2|                     | Hold the papers|
-|3|                     |Move the papers towards the cutting setup|
-|4|                     |Crush the papers|
-|5|                     |Store the crushed papers|
-|6|
+|2|| Hold the papers|
+|3||Move the papers towards the cutting setup|
+|4||Crush the papers|
+|5||Store the crushed papers|
+|6||Indicate the user after crushing papers|
+|7||Identify the item before crushing|
+|8||Indicate wheather the machine is On/Off|
+|9||Stop working if the paper exceeds the limit|
+|10||Indicate the user when the storage is completely filled|
+|11||Stop automatically after the paper is crushed|
+|12||Automatically output the crushed papers after the storage is filled completely|
+
+
+# Function Tree 
