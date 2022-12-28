@@ -59,3 +59,27 @@
 
 
 ## 2.6.4 Concept 4
+
+
+
+# 2.7 Pugh chart for alternative designs:
+
+
+
+
+Design   Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |  
+-- | -- | -- | -- | -- | -- | --
+Safety | 8 | + | Datum | ++ | - |  
+Ease of use | 9 | + | Datum | + | + |  
+Portability | 8 | ++ | Datum | + | - |  
+Use of   standard parts | 7 | -- | Datum | + | ++ |  
+Cost | 2 | ++ | Datum | - | -- |  
+Score(+) |   | 37 |   | 40 | 25 |  
+Score (-) |   | 14 |   | 2 | 20 |  
+Total |   | 23 |   | 38 | 5 |  
+
+
+
+</body>
+
+</html>
