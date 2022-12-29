@@ -30,7 +30,11 @@
 |----------|--------------|------|------|------|
 |1.|Sence the paper |IR sensor <img src="https://user-images.githubusercontent.com/120178517/209968106-e9deaf02-7d08-4682-a646-5e2df4ac52bc.png? w=2000" height="100" width="100"/>|Optical Sensor <img src="https://user-images.githubusercontent.com/120178517/209968813-a30a1bb5-b4ad-443d-b8e4-ea0ae5fe770f.png? w=2000" height="80" width="80"/>|Ultrasonic Sensor <img src="https://user-images.githubusercontent.com/120178517/209970102-49a8612f-e8ab-4974-a898-b4381f4bcb9d.png? w=2000" height="100" width="100"/>|
 |2|Handle Papers| Clippers <img src="https://user-images.githubusercontent.com/120178517/209981662-60009ea4-5f1d-4fd2-bf7c-927dc4198e7a.png? w=2000" height="100" width="100"/>|Roller <img src="https://user-images.githubusercontent.com/120178517/209982435-25a7d6d5-6f57-424a-972a-04f99b844e9f.png? w=2000" height="100" width="100"/>|Hand <img src="https://user-images.githubusercontent.com/120178517/209982662-3ef602b4-5f81-4d75-9259-b4155856f634.png? w=2000" height="100" width="100"/>|
-|3|Crushing Papers| Shredder Blades <img src="https://user-images.githubusercontent.com/120178517/209984052-f9a2f6ae-94f2-41ed-a7fd-c397be91834f.png?w=2000"  height="100" width="100"/>|
+|3|Crushing Papers| Shredder Blades <img src="https://user-images.githubusercontent.com/120178517/209984052-f9a2f6ae-94f2-41ed-a7fd-c397be91834f.png?w=2000"  height="100" width="100"/>|Laser <img src="https://user-images.githubusercontent.com/120178517/209985472-c39635f0-313b-48c1-b152-6dfb1067c180.png? w=2000"  height="100" width="100"/>|Paper Burner <img src="(https://user-images.githubusercontent.com/120178517/209985887-bc35bdf7-285c-416e-8749-f7bba829fa37.png? w=2000"  height="100" width="100"/>|
+|4|Move the Papers| Roller <img src="https://user-images.githubusercontent.com/120178517/209987098-b162c8b2-066e-4712-8a5b-aaa57848735a.png? w=2000"  height="100" width="100"/>|Conveyor belt <img src="https://user-images.githubusercontent.com/120178517/209987304-a3951f2a-b583-4876-a602-4a6a2b2b4676.png? w=2000"  height="100" width="100"/>|Paper Rotator <img src="https://user-images.githubusercontent.com/120178517/209987600-542bd1b7-78f0-415a-b108-179906499201.png? w=2000"  height="100" width="100"/>|
+
+
+
 
 
 
