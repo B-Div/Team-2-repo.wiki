@@ -29,7 +29,13 @@
 |SERIAL NO |Sub Functions |Mean 1|Mean 2|Mean 3|
 |----------|--------------|------|------|------|
 |1.|Sence the paper |IR sensor <img src="https://user-images.githubusercontent.com/120178517/209968106-e9deaf02-7d08-4682-a646-5e2df4ac52bc.png? w=2000" height="100" width="100"/>|Optical Sensor <img src="https://user-images.githubusercontent.com/120178517/209968813-a30a1bb5-b4ad-443d-b8e4-ea0ae5fe770f.png? w=2000" height="80" width="80"/>|Ultrasonic Sensor <img src="https://user-images.githubusercontent.com/120178517/209970102-49a8612f-e8ab-4974-a898-b4381f4bcb9d.png? w=2000" height="100" width="100"/>|
-|2|Handle Papers|Clippers
+|2|Handle Papers| Clippers <img src="https://user-images.githubusercontent.com/120178517/209981662-60009ea4-5f1d-4fd2-bf7c-927dc4198e7a.png? w=2000" height="100" width="100"/>|Roller <img src="https://user-images.githubusercontent.com/120178517/209982435-25a7d6d5-6f57-424a-972a-04f99b844e9f.png? w=2000" height="100" width="100"/>|Hand <img src="https://user-images.githubusercontent.com/120178517/209982662-3ef602b4-5f81-4d75-9259-b4155856f634.png? w=2000" height="100" width="100"/>|
+|3|Crushing Papers| Shredder Blades <img src="https://user-images.githubusercontent.com/120178517/209984052-f9a2f6ae-94f2-41ed-a7fd-c397be91834f.png?w=2000"  height="100" width="100"/>|
+
+
+
+
+
 
 
 
