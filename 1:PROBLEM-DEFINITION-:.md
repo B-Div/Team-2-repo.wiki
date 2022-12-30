@@ -1,6 +1,6 @@
 # Automatic Paper Cutting Machine :
 ## Need Statement:
-"The KLE College Exam office wanted to have paper dumping machine for their confidential work. So they wish to have automatic paper cutting machine. Which crush the paper into small pieces".
+### "The KLE College Exam office wanted to have paper dumping machine for their confidential work. So they wish to have automatic paper cutting machine, Which crush the paper into small pieces".
 
 ## 1.1 QUESTION AND ANSWERS:
                                                    Table 1:Question and Answers .
