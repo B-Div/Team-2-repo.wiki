@@ -9,8 +9,6 @@
 ### 3.Indication                                                                                                                       
 ### 4.Casing                                                                                                                     
 
-# 3.3 Selected Concept :
-![image](https://user-images.githubusercontent.com/120561901/210051021-ea2f6238-8708-4800-a020-a95d6e8e936c.png)
 
 # 3.3 Interaction Details
 
