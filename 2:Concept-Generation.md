@@ -89,6 +89,5 @@ Total |   | 23 |   | 38 | 5 |  
 
 
 
-</body>
-
-</html>
+# 2.7 Selected Concept :
+![image](https://user-images.githubusercontent.com/120561901/210051021-ea2f6238-8708-4800-a020-a95d6e8e936c.png)
