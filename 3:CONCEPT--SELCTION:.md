@@ -12,7 +12,7 @@
 # 3.3 Selected Concept :
 ![image](https://user-images.githubusercontent.com/120561901/210051021-ea2f6238-8708-4800-a020-a95d6e8e936c.png)
 
-# 3.4 Interaction Details
+# 3.3 Interaction Details
 
 Subsystem   1 | Subsystem 2 | Subsystem 3 | Subsystem 4 |  
 -- | -- | -- | -- | --
