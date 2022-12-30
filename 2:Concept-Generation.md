@@ -47,18 +47,19 @@
 
 # 2.4 Concept Generation :
 
-## 2.5.1 Concept 1
+## 2.5.1 Concept 1 BASAVARAJ TELI
 ![WhatsApp Image 2022-12-27 at 19 58 40](https://user-images.githubusercontent.com/120178275/209680821-2ebfaec1-9e2e-4a63-807d-0286dcc61a87.jpg)
 
 
 
-## 2.5.2 Concept 2
-![WhatsApp Image 2022-12-27 at 19 56 53](https://user-images.githubusercontent.com/120178275/209681165-76cd9f49-a9fa-4320-837e-ce72fbf81fed.jpg)
+## 2.5.2 Concept 2 AKASH CHAVAN
+![image](https://user-images.githubusercontent.com/120551117/210037461-b14d3a25-4192-438d-84c7-22f4a8142f92.png)
 
 
 
-## 2.5.3 Concept 3
-![WhatsApp Image 2022-12-27 at 19 56 55](https://user-images.githubusercontent.com/120178275/209681193-08e13c71-eadb-44e1-b09c-22b1df1087ae.jpg)
+## 2.5.3 Concept 3 AKHILESH GOUDA
+![image](https://user-images.githubusercontent.com/120551117/210037513-37861f8d-2242-4b5d-aea5-f19114e079b3.png)
+
 
 
 
