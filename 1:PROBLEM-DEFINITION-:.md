@@ -20,7 +20,7 @@
 |12|Wheather do you require any indication after the provided storage is completely filled| Yes| Function|
 |13|Which color should be the machine you require ?| It should be Grey in color| Constraint|
 |14|When do you require the machine to be delivered for you |It should be delivered within a 30 to 40 days | Constraints|
-|15|Do you require any sensor?|Yes|
+|15|Do you require any sensor?|Yes| Function|
 
 # 1.2 BASIC SURVEY AND REQUIREMENTS:
                                                   Table 2.Observation from a literature survey
@@ -58,6 +58,7 @@ Design an automatic paper cutting machine which should be portable ,works using 
 |5|It should be delivered within a 30 to 40 days|
 |6|It should be grey color|
 
+
 # PROBLEM DEFINITION VERSION 1.2
 Design an automatic paper cutting machine which should be portable ,works using both electricity and battery and should consist a storage for crushed papers. The machine should be a size of 2 cubic feet and of weight of 2.5 kgs which should work atleast 3 hrs continuously, and the machine should not cost more than Rs 3500 /-,and should be delivered with in a 30 to 40 days.
 
@@ -70,6 +71,7 @@ Design an automatic paper cutting machine which should be portable ,works using 
 |1| It should crush 2 pages at a time|
 |2| Yes we require a indicator in the machine|
 |3| Yes we need a indicator after completely filling of the storage|
+|4| Yes sensor is required|
 
 # PROBLEM DEFINITION VERSION 1.3
  
