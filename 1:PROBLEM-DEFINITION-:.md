@@ -9,7 +9,7 @@
 |1|What kind of machine do you require sir?|It should crush papers into small pieces. |Objective|
 |2|Wheather the machine should be Automatic or Manual ?| It should be Automatic.| Objective|
 |3|Wheather the machine should be Portable or Fixed ?|It should be portable| Objective|
-|4|Wheather the machine should operate with electricity or battery?| Both electricity and battery.| Objectives|
+|4|Wheather the machine should operate with electricity or battery?| Both electricity and battery.| Objective|
 |5|What is the size of machine that your expecting?| It should be 2 cubic feet| Constraint|
 |6|What should be the weight of the machine ?|It should not exceed 2.5 kgs| Constraint|
 |7|How many papers do you want to crush at a time| It should crush 2 pages at a time| Function|
@@ -19,7 +19,7 @@
 |11|How long should the machine work continuously?| It should work 3 hrs continuously| Constraint|
 |12|Wheather do you require any indication after the provided storage is completely filled|  Yes we need a indicator after completely filling of the storage| Function|
 |13|Which color should be the machine you require ?| It should be Grey in color| Objective|
-|14|When do you require the machine to be delivered for you |It should be delivered within a month| Constraints|
+|14|When do you require the machine to be delivered for you |It should be delivered within a 30 to 40 days | Constraints|
 
 # 1.2 BASIC SURVEY AND REQUIREMENTS:
                                                   Table 2.Observation from a literature survey
@@ -54,10 +54,10 @@ Design an automatic paper cutting machine which should be portable ,works using 
 |2|It should not exceed 2.5 kgs|
 |3|Around Rs 3500 /-|
 |4|It should work 3 hrs continuously|
-|5|It should be delivered within a month|
+|5|It should be delivered within a 30 to 40 days|
 
 # PROBLEM DEFINITION VERSION 1.2
-Design an automatic paper cutting machine which should be portable ,works using both electricity and battery and should consist a storage for crushed papers. The machine should be a size of 2 cubic feet and of weight of 2.5 kgs which should work atleast 3 hrs continuously, and the machine should not cost more than Rs 3500 /-,and should be delivered with in a month.
+Design an automatic paper cutting machine which should be portable ,works using both electricity and battery and should consist a storage for crushed papers. The machine should be a size of 2 cubic feet and of weight of 2.5 kgs which should work atleast 3 hrs continuously, and the machine should not cost more than Rs 3500 /-,and should be delivered with in a 30 to 40 days.
 
 
 
@@ -71,4 +71,4 @@ Design an automatic paper cutting machine which should be portable ,works using 
 
 # PROBLEM DEFINITION VERSION 1.3
  
-Design an automatic paper cutting machine which should be portable ,works using both electricity and battery and should consist a storage for crushed papers. The machine should be a size of 2 cubic feet and of weight of 2.5 kgs which should work atleast 3 hrs continuously, and the machine should not cost more than Rs 3500/-,and should be delivered with in a month. The machine should crush 2 pages at a time, and should indicate the user wheather the machine is on/off, and also after the storage is completely filled.                  
+Design an automatic paper cutting machine which should be portable ,works using both electricity and battery and should consist a storage for crushed papers. The machine should be a size of 2 cubic feet and of weight of 2.5 kgs which should work atleast 3 hrs continuously, and the machine should not cost more than Rs 3500/-,and should be delivered with in a 30 to 40 days. The machine should crush 2 pages at a time, and should indicate the user wheather the machine is on/off, and also after the storage is completely filled.                  
