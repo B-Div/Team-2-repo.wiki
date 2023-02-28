@@ -1,12 +1,12 @@
-# Automatic Paper Cutting Machine :
+# Automatic Paper Shredder Machine :
 ## Need Statement:
-### "The KLE Technological University ,Belagavi. Want to have Automatic Paper Crushing Machine for their confidential work":
+### "The KLE Technological University ,Belagavi. Want to have Automatic Paper Shredding Machine for their confidential work":
 
 ## 1.1 QUESTION AND ANSWERS:
                                                    Table 1:Question and Answers .
 |Sl.No| Question| Answers| Objectives/Constraints/Functions|
 |-----|--------|-------|---------------------------------|
-|1|What kind of machine do you require ?|Paper Cutting Machine. |Objective|
+|1|What kind of machine do you require ?|Paper Shredding Machine. |Objective|
 |2|Wheather the machine should be Automatic or Manual or Semi-Automatic?| It should be Automatic.| Objective|
 |3|Wheather the machine should be Portable or Fixed ?|It should be portable| Objective|
 |4|Wheather the machine should operate with electricity or battery?| Both electricity and battery.| Objective|
@@ -35,7 +35,7 @@
                                                   Table 3 Objectives of client
 |Sl.No| Objectives|
 |-----|-----------|
-|1|Paper cutting machine|
+|1|Paper shredding machine|
 |2|It should be Automatic|
 |3|It should be Portable|
 |4|Both electricity and battery|
@@ -43,7 +43,7 @@
 
 
 # PROBLEM DEFINITION VERSION 1.1 
-Design an automatic paper cutting machine which should be portable ,works using both electricity and battery and should consist a storage for crushed papers.
+Design an automatic paper shredding machine which should be portable ,works using both electricity and battery and should consist a storage for crushed papers.
 
 # 1.4 IDENTIFYING CLIENTS CONSTRAINTS:
 
@@ -60,7 +60,7 @@ Design an automatic paper cutting machine which should be portable ,works using 
 
 
 # PROBLEM DEFINITION VERSION 1.2
-Design an automatic paper cutting machine which should be portable ,works using both electricity and battery and should consist a storage for crushed papers. The machine should be a size of 2 cubic feet and of weight of 2.5 kgs which should work atleast 3 hrs continuously, and the machine should not cost more than Rs 3500 /-,and should be delivered with in a 30 to 40 days.
+Design an automatic paper shredding machine which should be portable ,works using both electricity and battery and should consist a storage for crushed papers. The machine should be a size of 2 cubic feet and of weight of 2.5 kgs which should work atleast 3 hrs continuously, and the machine should not cost more than Rs 3500 /-,and should be delivered with in a 30 to 40 days.
 
 
 
@@ -75,4 +75,4 @@ Design an automatic paper cutting machine which should be portable ,works using 
 
 # PROBLEM DEFINITION VERSION 1.3
  
-Design an automatic paper cutting machine which should be portable ,works using both electricity and battery and should consist a storage for crushed papers. The machine should be a size of 2 cubic feet and of weight of 2.5 kgs which should work atleast 3 hrs continuously, and the machine should not cost more than Rs 3500/-,and should be delivered with in a 30 to 40 days. The machine should crush 2 pages at a time, and should indicate the user wheather the machine is on/off, and also after the storage is completely filled.                  
+Design an automatic paper shredding machine which should be portable ,works using both electricity and battery and should consist a storage for crushed papers. The machine should be a size of 2 cubic feet and of weight of 2.5 kgs which should work atleast 3 hrs continuously, and the machine should not cost more than Rs 3500/-,and should be delivered with in a 30 to 40 days. The machine should crush 2 pages at a time, and should indicate the user wheather the machine is on/off, and also after the storage is completely filled.                  
