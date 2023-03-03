@@ -1,6 +1,6 @@
 # Automatic Paper Shredder Machine :
 ## Need Statement:
-### "The KLE Technological University ,Belagavi. Want to have Automatic Paper Shredding Machine for their confidential work":
+### "The KLE college exam office wanted to have paper crushing machine for their confidential work. So they wish to have “AUTOMATIC PAPER SHREDDING” MACHINE which cuts paper into small pieces".
 
 ## 1.1 QUESTION AND ANSWERS:
                                                    Table 1:Question and Answers .
