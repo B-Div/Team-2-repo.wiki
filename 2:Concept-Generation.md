@@ -61,8 +61,7 @@
 
 
 ## 2.5.3 Concept 3 [AKHILESH GOUDA]
-![akhi](https://user-images.githubusercontent.com/120551117/221950861-3a4c86d3-0e39-4126-aaa0-432ea4db64a0.jpg)
-
+![image](https://user-images.githubusercontent.com/120551117/222707646-b986a711-9b5e-44f0-8eeb-e84ec08584a1.png)
 
 
 
@@ -90,4 +89,4 @@ Total |   | 23 |   | 38 | 5 |  
 
 
 # 2.7 Selected Concept :
-![akhi](https://user-images.githubusercontent.com/120551117/221951167-20329536-a7c4-47ed-88cf-19d08a90de3b.jpg)
+![image](https://user-images.githubusercontent.com/120551117/222707732-86ab7d78-0f20-47f0-9695-a24f92b1e0cd.png)
