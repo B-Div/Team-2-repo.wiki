@@ -10,17 +10,16 @@
 |2|Wheather the machine should be Automatic or Manual or Semi-Automatic?| It should be Semi-Automatic.| Objective|
 |3|Wheather the machine should be Portable or Fixed ?|It should be portable| Objective|
 |4|Wheather the machine should operate with electricity or battery?| Both electricity and battery.| Objective|
-|5|What is the size of machine that your expecting?| It should be 2 cubic feet| Constraint|
+|5|What is the size of machine that your expecting?| It should be 1.5 cubic feet| Constraint|
 |6|What should be the weight of the machine ?|It should not exceed 2.5 kgs| Constraint|
 |7|How many papers do you want to crush at a time?| 2 Papers| Constraint|
 |8|What is the expected budget?| Around Rs.3500| Constraint|
 |9|Wheather do you require a storage for crushed papers?| Yes | Objective|
 |10|Do you require any indication after completion of crushing of papers?| Yes | Function|
-|11|How long should the machine work continuously?| It should work 3 hrs continuously| Constraint|
+|11|How long should the machine work continuously?| It should work 2 hrs continuously| Constraint|
 |12|Wheather do you require any indication after the provided storage is completely filled| Yes| Function|
-|13|Which color should be the machine you require ?| It should be Grey in color| Constraint|
-|14|When do you require the machine to be delivered for you |It should be delivered within a 30 to 40 days | Constraints|
-|15|Do you require any sensor?|Yes| Function|
+|13|When do you require the machine to be delivered for you |It should be delivered within a 30 to 40 days | Constraints|
+|14|Do you require any sensor?|Yes| Function|
 
 # 1.2 BASIC SURVEY AND REQUIREMENTS:
                                                   Table 2.Observation from a literature survey
@@ -29,21 +28,21 @@
 |1|Weight of machine| It should not exceed 2.5 kgs and easy to transport|
 |2|Cost of machine| It should be around 3500 rupees|
 |3|Materials should be used| Materials to be used are of better quality and light weight|
-|4|Size of machine| 2cubic feet|
+|4|Size of machine| 1.5 cubic feet|
 
 # 1.3 IDENTIFYING CLIENTS OBJECTIVES:
                                                   Table 3 Objectives of client
 |Sl.No| Objectives|
 |-----|-----------|
 |1|Paper shredding machine|
-|2|It should be Automatic|
+|2|It should be semi-Automatic|
 |3|It should be Portable|
 |4|Both electricity and battery|
 |5|Yes the storage is required|
 
 
 # PROBLEM DEFINITION VERSION 1.1 
-Design an automatic paper shredding machine which should be portable ,works using both electricity and battery and should consist a storage for crushed papers.
+Design an semi-automatic paper shredding machine which should be portable ,works using both electricity and battery and should consist a storage for crushed papers.
 
 # 1.4 IDENTIFYING CLIENTS CONSTRAINTS:
 
@@ -51,10 +50,10 @@ Design an automatic paper shredding machine which should be portable ,works usin
 
 |Sl.No| Constraints|
 |-----|------------|
-|1|It should be 2cubic feet|
+|1|It should be 1.5 cubic feet|
 |2|It should not exceed 2.5 kgs|
 |3|Around Rs 3500 /-|
-|4|It should work 3 hrs continuously|
+|4|It should work 2 hrs continuously|
 |5|It should be delivered within a 30 to 40 days|
 |6|It should be grey color|
 
