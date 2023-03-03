@@ -7,7 +7,7 @@
 |Sl.No| Question| Answers| Objectives/Constraints/Functions|
 |-----|--------|-------|---------------------------------|
 |1|What kind of machine do you require ?|Paper Shredding Machine. |Objective|
-|2|Wheather the machine should be Automatic or Manual or Semi-Automatic?| It should be Automatic.| Objective|
+|2|Wheather the machine should be Automatic or Manual or Semi-Automatic?| It should be Semi-Automatic.| Objective|
 |3|Wheather the machine should be Portable or Fixed ?|It should be portable| Objective|
 |4|Wheather the machine should operate with electricity or battery?| Both electricity and battery.| Objective|
 |5|What is the size of machine that your expecting?| It should be 2 cubic feet| Constraint|
