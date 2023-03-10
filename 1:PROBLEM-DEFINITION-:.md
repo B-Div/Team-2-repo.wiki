@@ -67,8 +67,8 @@ Design an paper shredding machine which should be portable ,works using both ele
 |Sl.No| Functions| 
 |-----|----------|
 |1| It should crush 2 pages at a time|
-|2| No we require a indicator in the machine|
-|3| No we need a indicator after completely filling of the storage|
+|2| No we don't require a indicator in the machine|
+|3| No we don't need a indicator after completely filling of the storage|
 |4| No sensor is required|
 
 # PROBLEM DEFINITION VERSION 1.3
