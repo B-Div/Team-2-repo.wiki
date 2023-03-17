@@ -73,4 +73,4 @@ Design an paper shredding machine which should be portable ,works using both ele
 
 # PROBLEM DEFINITION VERSION 1.3
  
-Design an  paper shredding machine which should be portable ,works using both electricity and battery and should consist a storage for crushed papers. The machine should be a size of 1.5 cubic feet and of weight of 2.5 kgs which should work atleast 2 hrs continuously, and the machine should not cost more than Rs 3500/-,and should be delivered with in a 30 to 40 days. The machine should crush 2 pages at a time.                 
+Design an  paper shredding machine which should be portable ,works using both electricity and battery and should consist a storage for crushed papers. The machine should be a size of 1.5 cubic feet and of weight of 2.5 kgs which should work atleast 2 hrs continuously, and the machine should not cost more than Rs 3500/-,and should be delivered with in a 30 to 40 days. The machine should crush 1 paper at a time.                 
